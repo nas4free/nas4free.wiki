@@ -1,3 +1,3 @@
-Welcome to the nas4free wiki!
+To nas4free wiki see: http://wiki.nas4free.org
 
-See: http://wiki.nas4free.org
+For bugs & patches see: http://sourceforge.net/p/nas4free/_list/tickets
